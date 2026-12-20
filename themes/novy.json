@@ -1,0 +1,42 @@
+{
+  "theme": "Novy MD",
+  "AUTHOR": "Novy MD",
+  "LANGUAGE": "English",
+  "LANGCODE": "en",
+  "STRINGS": {
+    "global": {
+      "botName": "Novy MD",
+      "body": "WhatsApp Bot",
+      "greet": "Boss",
+      "greet2": "Hey Boss",
+      "pic1": "data/novy-bot.jpg",
+      "pic2": "data/novy-bot.jpg",
+      "pic3": "data/novy-bot.jpg",
+      "pic4": "data/novy-bot.jpg",
+      "pic5": "data/novy-bot.jpg",
+      "pic6": "data/novy-bot.jpg",
+      "pic7": "data/novy-bot.jpg",
+      "dotbody": "Novy MD is online.",
+      "promote": "Admin role granted.",
+      "demote": "Admin role removed.",
+      "antlink": "Link detected. *Goodbye.*",
+      "mention": "Please mention a user.",
+      "title": "Novy MD",
+      "footer": "Novy MD",
+      "by": "Made by: Novy MD",
+      "success": "Done ✓",
+      "wait": "*Processing your request* ✅",
+      "admin": "⛔ This command is for group admins only.",
+      "botAdmin": "❗ Please give me admin role first.",
+      "owner": "⛔ This command is reserved for the bot owner.",
+      "group": "❗ This feature is for groups only.",
+      "private": "⚠️ This feature is for private chats only.",
+      "bot": "⚠️ This feature is for the bot number only.",
+      "alive": "System online. All functions nominal.",
+      "aliveEmoji": "⚡"
+    },
+    "error": {
+      "text": "⚠️ An error occurred. Please try again."
+    }
+  }
+}
